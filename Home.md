@@ -5,3 +5,5 @@ Welcome to the Onepiece wiki!
 * Convert amount from JPY to HKD
 * Component:
   * forex-python 
+
+**Raspberry Pi**
