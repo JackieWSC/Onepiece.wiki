@@ -18,6 +18,18 @@ Welcome to the Onepiece wiki!
   * Follow the guide below to install Raspberry Pi https://www.raspberrypi.org/learning/software-guide/
   * Download the NOOBS from https://www.raspberrypi.org/downloads/noobs/
   * Format the SD class from https://www.raspberrypi.org/learning/software-guide/quickstart/
+  * Unzip the NOOBS_v2_4_4.zip and copy the files inside the NOOBS_v2_4_4 folder to SD card
+** Start the box ** 
+* Connect the HDMI, Keyboard, Mouse, LAN and Power Adapter
+* Install the Raspbian as OS
+* Enable the ssh
+
+**Update the Raspbian**
+* sudo apt-get -y update
+* sudo apt-get -y upgrade
+* sudo apt-get -y install tightvncerver
+
+
 
 **Link**
 * https://www.raspberrypi.org/
