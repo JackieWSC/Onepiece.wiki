@@ -31,6 +31,5 @@ Welcome to the Onepiece wiki!
 * sudo apt-get -y install tightvncerver
 
 
-
 **Link**
 * https://www.raspberrypi.org/
