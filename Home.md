@@ -28,8 +28,18 @@ Welcome to the Onepiece wiki!
 **Update the Raspbian**
 * sudo apt-get -y update
 * sudo apt-get -y upgrade
-* sudo apt-get -y install tightvncerver
+* sudo apt-get -y install tightvncserver
 
+**tightvncserver**
+* start the tightvncserver
+  * >tightvncerver
+* Stop the tightvncserver
+  * >tightvncserver -kill :1
+* Set the vnc server password
+  * >vncpasswd
+* Connect form mac
+  * command+k
+  * vnc://192.168.31.168:5901
 
 **Link**
 * https://www.raspberrypi.org/
