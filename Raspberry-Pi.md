@@ -48,3 +48,4 @@
 
 **Link**
 * https://www.raspberrypi.org/
+* https://askubuntu.com/questions/162391/how-do-i-fix-my-locale-issue
