@@ -33,5 +33,11 @@
   * command+k
   * vnc://192.168.31.168:5901
 
+**Blynk an LED on Raspberry Pi**
+  * We don't support BLE of Raspberry Pi 3 >.<
+  * Reference
+    * https://www.youtube.com/watch?v=LJ3ic8C8CcA
+    * http://help.blynk.cc/
+
 **Link**
 * https://www.raspberrypi.org/
