@@ -35,12 +35,21 @@
 
 **Blynk an LED on Raspberry Pi**
   * We don't support BLE of Raspberry Pi 3 >.<
-  * Step on Raspberry Pi
+  * Step to install node.js on Raspberry Pi
     *     sudo apt-get purge node nodejs node.js -y
     *     sudo apt-get autoremove   
     *     curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash 
     *     sudo apt-get update && sudo apt-get upgrade
     *     sudo apt-get install build-essential nodejs -y
+  * Check the npm version
+    *     node --version
+    *     npm -v
+    *     sudo npm install blynk-library -g
+    *     sudo npm install onoff -g
+  * Run default Blynk client (replace YourAuthToken):
+    *     export PATH=$PATH:/opt/nodejs/bin/
+    *     unset NODE_PATH
+    *     blynk-client YourAuthToken
   * Reference
     * https://www.youtube.com/watch?v=LJ3ic8C8CcA
     * http://help.blynk.cc/
