@@ -60,6 +60,7 @@
 * Unzip the file
 * Check the location of your_sketchbook_folder, by checking "File>Preferences" 
   * /root/sketchbook/libraries
+  * /home/pi/sketchbook
   *     sudo cp -r libraries/ /root/sketchbook/
   *     sudo cp -r tools/ /root/sketchbook/
 * Link
