@@ -34,26 +34,37 @@
   * vnc://192.168.31.168:5901
 
 **Blynk an LED on Raspberry Pi**
-  * We don't support BLE of Raspberry Pi 3 >.<
-  * Step to install node.js on Raspberry Pi
-    *     sudo apt-get purge node nodejs node.js -y
-    *     sudo apt-get autoremove   
-    *     curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash 
-    *     sudo apt-get update && sudo apt-get upgrade
-    *     sudo apt-get install build-essential nodejs -y
-  * Check the npm version
-    *     node --version
-    *     npm -v
-    *     sudo npm install blynk-library -g
-    *     sudo npm install onoff -g
-  * Run default Blynk client (replace YourAuthToken):
-    *     export PATH=$PATH:/opt/nodejs/bin/
-    *     unset NODE_PATH
-    *     blynk-client YourAuthToken
-  * Reference
-    * https://www.youtube.com/watch?v=LJ3ic8C8CcA
-    * http://help.blynk.cc/
-    * http://help.blynk.cc/how-to-connect-different-hardware-with-blynk/raspberry-pi/how-to-install-nodejs-library-on-linux
+* We don't support BLE of Raspberry Pi 3 >.<
+* Step to install node.js on Raspberry Pi
+  *     sudo apt-get purge node nodejs node.js -y
+  *     sudo apt-get autoremove   
+  *     curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash 
+  *     sudo apt-get update && sudo apt-get upgrade
+  *     sudo apt-get install build-essential nodejs -y
+* Check the npm version
+  *     node --version
+  *     npm -v
+  *     sudo npm install blynk-library -g
+  *     sudo npm install onoff -g
+* Run default Blynk client (replace YourAuthToken):
+  *     export PATH=$PATH:/opt/nodejs/bin/
+  *     unset NODE_PATH
+  *     blynk-client YourAuthToken
+* Reference
+  * https://www.youtube.com/watch?v=LJ3ic8C8CcA
+  * http://help.blynk.cc/
+  * http://help.blynk.cc/how-to-connect-different-hardware-with-blynk/raspberry-pi/how-to-install-nodejs-library-on-linux
+
+**Install Blynk library on RPi**
+* Download the latest release .zip file.
+* Unzip the file
+* Check the location of your_sketchbook_folder, by checking "File>Preferences" 
+  * /root/sketchbook/libraries
+  * sudo cp -r libraries/ /root/sketchbook/
+  * sudo cp -r tools/ /root/sketchbook/
+* Link
+  * http://www.blynk.cc/getting-started/
+  
 
 **Link**
 * https://www.raspberrypi.org/
