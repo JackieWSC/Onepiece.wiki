@@ -24,7 +24,7 @@
 
 **tightvncserver**
 * start the tightvncserver
-  * >tightvncerver
+  * >tightvncserver
 * Stop the tightvncserver
   * >tightvncserver -kill :1
 * Set the vnc server password
@@ -60,8 +60,8 @@
 * Unzip the file
 * Check the location of your_sketchbook_folder, by checking "File>Preferences" 
   * /root/sketchbook/libraries
-  * sudo cp -r libraries/ /root/sketchbook/
-  * sudo cp -r tools/ /root/sketchbook/
+  *     sudo cp -r libraries/ /root/sketchbook/
+  *     sudo cp -r tools/ /root/sketchbook/
 * Link
   * http://www.blynk.cc/getting-started/
   
