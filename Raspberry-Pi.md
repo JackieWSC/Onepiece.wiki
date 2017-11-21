@@ -63,8 +63,14 @@
   * /home/pi/sketchbook
   *     sudo cp -r libraries/ /root/sketchbook/
   *     sudo cp -r tools/ /root/sketchbook/
+  * Build Blynk
+  *     cd blynk-library/linux
+  *     make clean all target=raspberry
+  * Run Blynk
+  *    sudo ./blynk --token=YourAuthToken
 * Link
   * http://www.blynk.cc/getting-started/
+  * https://github.com/blynkkk/blynk-library/releases/tag/v0.4.10
   
 
 **Link**
