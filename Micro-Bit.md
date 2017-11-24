@@ -1,4 +1,4 @@
-**What si Micro Bit**
+**What is Micro Bit**
 * ARM based embedded system designed by BBC in UK, it can used to learn coding for fun.
 * The board sizes is 4cmx5cm, including 5x5 LEDs, two programmable buttons
 * power by usb or external battery
