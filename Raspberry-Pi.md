@@ -1,28 +1,28 @@
-**Raspberry Pi**
+# Raspberry Pi
 * small single board computers
 * latest version is Raspberry Pi 3 Model B
   * CPU:1.2 GHz 64-bit quad-core ARM Cortex-A53
   * Architecture:ARMv8-A (64/32-bit)
   * Memory:1 GB
 
-**Installation**
+## Installation
 * Install the NOOBS (New Out Of Box Software)
   * Follow the guide below to install Raspberry Pi https://www.raspberrypi.org/learning/software-guide/
   * Download the NOOBS from https://www.raspberrypi.org/downloads/noobs/
   * Format the SD class from https://www.raspberrypi.org/learning/software-guide/quickstart/
   * Unzip the NOOBS_v2_4_4.zip and copy the files inside the NOOBS_v2_4_4 folder to SD card
 
-**Start the box** 
+## Start the box
 * Connect the HDMI, Keyboard, Mouse, LAN and Power Adapter
 * Install the Raspbian as OS
 * Enable the ssh
 
-**Update the Raspbian**
+## Update the Raspbian
 * sudo apt-get -y update
 * sudo apt-get -y upgrade
 * sudo apt-get -y install tightvncserver
 
-**tightvncserver**
+## tightvncserver
 * start the tightvncserver
   * >tightvncserver
 * Stop the tightvncserver
@@ -33,8 +33,8 @@
   * command+k
   * vnc://192.168.31.168:5901
 
-**Blynk an LED on Raspberry Pi**
-***Node.js***
+# Blynk an LED on Raspberry Pi
+## Node.js
 * We don't support BLE of Raspberry Pi 3 >.<
 * Step to install node.js on Raspberry Pi
   *     sudo apt-get purge node nodejs node.js -y
@@ -56,9 +56,9 @@
   * http://help.blynk.cc/
   * http://help.blynk.cc/how-to-connect-different-hardware-with-blynk/raspberry-pi/how-to-install-nodejs-library-on-linux
 
-***C++***
 
-**Install Blynk library on RPi**
+
+# Install Blynk library on RPi
 * It is used to control arduino uno (as there is no BLE and ETH access) via RPi
 * Download the latest release .zip file.
 * Unzip the file
@@ -77,6 +77,6 @@
   * https://github.com/blynkkk/blynk-library/releases/tag/v0.4.10
   
 
-**Link**
+# Link
 * https://www.raspberrypi.org/
 * https://askubuntu.com/questions/162391/how-do-i-fix-my-locale-issue
