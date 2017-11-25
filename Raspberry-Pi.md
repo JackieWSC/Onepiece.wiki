@@ -65,6 +65,8 @@
 *     cd blynk-library/linux
 *     make clean all target=raspberry
 *     sudo ./blynk --token=YourAuthToken
+* It able to connect with Blynk Apps
+* Edit the main.cpp to play with Blynk
 
 # Install Blynk library on RPi
 * It is used to control arduino uno (as there is no BLE and ETH access) via RPi
