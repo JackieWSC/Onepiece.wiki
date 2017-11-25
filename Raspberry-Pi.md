@@ -34,6 +34,7 @@
   * vnc://192.168.31.168:5901
 
 **Blynk an LED on Raspberry Pi**
+***Node.js***
 * We don't support BLE of Raspberry Pi 3 >.<
 * Step to install node.js on Raspberry Pi
   *     sudo apt-get purge node nodejs node.js -y
@@ -55,7 +56,10 @@
   * http://help.blynk.cc/
   * http://help.blynk.cc/how-to-connect-different-hardware-with-blynk/raspberry-pi/how-to-install-nodejs-library-on-linux
 
+***C++***
+
 **Install Blynk library on RPi**
+* It is used to control arduino uno (as there is no BLE and ETH access) via RPi
 * Download the latest release .zip file.
 * Unzip the file
 * Check the location of your_sketchbook_folder, by checking "File>Preferences" 
