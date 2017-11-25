@@ -56,7 +56,15 @@
   * http://help.blynk.cc/
   * http://help.blynk.cc/how-to-connect-different-hardware-with-blynk/raspberry-pi/how-to-install-nodejs-library-on-linux
 
-
+## C++
+* Download the Blynk_Release_v0.4.10.zip from github
+* unzip the file and found two folders libraries and tools
+* create blynk0.4.10 folder under ~
+* move two folders libraries and tools to blynk0.4.10
+* To check that wiringPi is installed, you can use "gpio -v" to check
+*     cd blynk-library/linux
+*     make clean all target=raspberry
+*     sudo ./blynk --token=YourAuthToken
 
 # Install Blynk library on RPi
 * It is used to control arduino uno (as there is no BLE and ETH access) via RPi
