@@ -19,6 +19,31 @@ output:
 1 - 2 !!
 ```
 
+# expr
+example 1
+```tcl
+set num1 10
+set num2 2
+
+set diffNum [ expr {$num1 - $num2} ]
+puts [ format "%d" $diffNum ]
+
+output:
+8
+```
+
+example 2
+```tcl
+set num1 "10"
+set num2 "2"
+
+set diffNum [ expr {$num1 - $num2} ]
+puts [ format "%d" $diffNum ]
+
+otuput:
+8
+```
+
 # Time
 example 1
 ```tcl
