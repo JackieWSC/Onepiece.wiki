@@ -9,5 +9,10 @@
   * S is Signal
   * V is Voltage  
   * G is Ground
+
+**leds RGB NeoPixel WS2812**
+* API
+  * NeoPixelBrightnessBus
+    * https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBrightnessBus-object
   
  
