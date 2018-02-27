@@ -1,6 +1,10 @@
 # Pandas
 * It requires to install follow libraries
-  * pip install pandas
+  * sudo pip install pandas
+    * suggestion to use this command to install
+    ```
+    sudo apt-get install python-pandas
+    ```
   * pip install numpv
   * pip install matplotlib
 
