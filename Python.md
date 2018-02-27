@@ -1,5 +1,12 @@
 # Pandas
-* Install
+* It requires to install follow libraries
   * pip install pandas
   * pip install numpv
   * pip install matplotlib
+
+# Q & A
+1.  If i try to install Matplotlib I am getting this error if i use "pip install matplotlib"
+    * As pip's caching mechanism is trying to read the entire file into memory before caching it… which poses a problem in a limited-memory environment, as matplotlib is ~50mb. A simpler solution, until pip is patched to use a constant-space caching algorithm, is to run pip with  --no-cache-dir to avoid the cache:
+    ```
+    $ pip --no-cache-dir install matplotlib
+    ```
