@@ -26,6 +26,6 @@ L298N Dual H Bridge DC Motor Drive setup
 
 Raspberry Pi GPIO Setup to Ultrasonic Module HC-SR04 Distance Sensor
   * PIN 3 (GPIO 2) connect to Trig
-  * PIN 4 (5V PWR) connect to VCC
+  * PIN 4 (5V PWR) connect to VCC (PWD)
   * PIN 5 (GPIO 3) connect to Echo
   * PIN 6 (GND) connect to GND
