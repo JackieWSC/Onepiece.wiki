@@ -10,6 +10,7 @@
 * C++ language
 * Blynk
 
+## GPIO Connection
 Raspberry Pi GPIO Setup to L298N Dual H Bridge DC Motor Drive setup
   * PIN 2 (5V PWR) connect to Motor Power supply
   * PIN 39 (GND) connect to GND
