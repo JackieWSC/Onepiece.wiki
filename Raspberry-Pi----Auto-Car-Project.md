@@ -44,6 +44,15 @@ void setup()
   timer.setInterval(1000L, distanceSensor);
 }
 ```
+  * main loop
+```
+void loop()
+{
+  Blynk.run();
+  timer.run();
+  autoRun();
+}
+```
   * Timer event
      * Print the running time each 1 second to V10
 ```
@@ -84,6 +93,83 @@ int getDistance()
 
 }
 ```
+  * Auto run logic
+    * if the distance between 20-50 cm, turn left
+    * then move forward until the distance is less than 20
+```
+void autoRun()
+{
+    if (m_isAuto) {
+        if (m_distance > 50) {
+	    // forward
+	    Execute(Action::forward);
+	}
+	else if (m_distance < 20){
+	    // backward
+	    Execute(Action::backward);
+	}
+	else {
+	    // if the distance is 20 to 50 then turn left
+	    Execute(Action::left);
+	}
+    }
+}
+```
+  * movement logic
+    * when GPIO 17 is enable, the left motor move forward
+    * when GPIO 18 is enable, the left motor move backward
+    * when GPIO 23 is enable, the right motor move forward
+    * when GPIO 24 is enable, the right motor move backward
+```
+void Execute(bool leftForward, bool leftBackward, bool rightForward, bool rightBackward)
+{
+    //analogWrite(21, 255); //Sets speed variable via PWM 
+    digitalWrite(17, leftForward);
+    digitalWrite(18, leftBackward);
+    digitalWrite(23, rightForward);
+    digitalWrite(24, rightBackward);
+}
+
+void Execute(Action action)
+{
+    if ( action != m_lastAction )
+    {
+        switch(action) 
+        {
+            case Action::left:
+                printf("left\n");
+                Execute(true, false, true, false); 
+                break;
+            
+            case Action::right: 
+                printf("right\n");
+                Execute(false, true, false, true); 
+                break;
+            
+            case Action::forward: 
+                printf("forward\n");
+                Execute(false, true, true, false); 
+                break;
+            
+            case Action::backward: 
+                printf("backward\n");
+                Execute(true, false, false, true); 
+                break;
+            
+            case Action::stop: 
+                printf("stop\n");
+                Execute(false, false, false, false); 
+                break;
+
+            default: 
+                printf("default");
+        }
+
+        m_lastAction = action;
+    }
+}
+```
+
 
 ## GPIO Connection
 Raspberry Pi GPIO Setup to L298N Dual H Bridge DC Motor Drive setup
