@@ -58,8 +58,11 @@ void myTimerEvent()
 }
 ```
   * Distance Sensor
-    * Turn on the singnal on 2ms and turn off the signal on 10m
-    * Use to calculate the singla return time and calculate the object distance
+    * Use sonar to detect the distance to an object like bats do
+    * the transmitter (trig pin) send a signal high frequency sound
+    * when the signal finds the object, it is reflected 
+    * the transmitter (echo pin) receives it
+    * the time between the transmission and reception allows us to know the distance to an object
 ```
 int getDistance()
 {
