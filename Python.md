@@ -15,6 +15,6 @@
     $ pip --no-cache-dir install matplotlib
     ```
 ### Lesson 2 - Pandas basic, data frame, index, column
-  * [pandasLesson2](/JackieWSC/Onepiece/blog/master/python/pandas/pandasLesson2.py)
+  * [pandasLesson2](/JackieWSC/Onepiece/blob/master/python/pandas/pandasLesson2.py)
 ### Lesson 3 - Pandas IO, read from csv file, write to csv, html file
   * [pandasLesson3](/JackieWSC/Onepiece/blob/master/python/pandas/pandasLesson3.py)
