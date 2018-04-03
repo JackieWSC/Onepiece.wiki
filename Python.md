@@ -20,3 +20,7 @@
   * [pandasLesson3](/JackieWSC/Onepiece/blob/master/python/pandas/pandasLesson3.py)
 ### Lesson 4 - Pandas with quandl api, get html table on website
   * [pandasLesson3](/JackieWSC/Onepiece/blob/master/python/pandas/pandasLesson4.py)
+### Lesson 5 - Pandas data frame concatenation and appending
+  * [pandasLesson3](/JackieWSC/Onepiece/blob/master/python/pandas/pandasLesson5.py)
+### Lesson 6 - Pandas data frame joining and merging 
+  * [pandasLesson3](/JackieWSC/Onepiece/blob/master/python/pandas/pandasLesson6.py)
