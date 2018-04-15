@@ -1,2 +1,15 @@
+# Django 2.0
+
+### ForeignKey
+```
+restaurant = models.ForeignKey(Restaurant, on_delete=models.PROTECT)
+```
+
+### SQL management
+```
+python manage.py sqlmigrate myapp 0001_initial
+```
+
 ### Reference
-https://scotch.io/tutorials/build-your-first-python-and-django-application
+* https://scotch.io/tutorials/build-your-first-python-and-django-application
+* http://dokelung-blog.logdown.com/posts/220283-django-note-2-views-and-urls
