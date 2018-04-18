@@ -1,5 +1,10 @@
 # Django 2.0
 
+### Common Command
+```
+python manage.py runserver
+python manage.py shell
+```
 ### ForeignKey
 ```
 restaurant = models.ForeignKey(Restaurant, on_delete=models.PROTECT)
