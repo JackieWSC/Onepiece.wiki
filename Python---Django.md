@@ -4,6 +4,9 @@
 ```
 python manage.py runserver
 python manage.py shell
+python manage.py check // if <1.7 - python manage.py validate
+python manage.py makemigrations restaurants // if <1.7 - python manage.py sqlall restaurants
+python manage.py migrate restaurants 0001 // if <1.7 - python manage.py syncdb
 ```
 ### ForeignKey
 ```
@@ -18,3 +21,4 @@ python manage.py sqlmigrate myapp 0001_initial
 ### Reference
 * https://scotch.io/tutorials/build-your-first-python-and-django-application
 * http://dokelung-blog.logdown.com/posts/220283-django-note-2-views-and-urls
+* https://github.com/twtrubiks/django-tutorial
