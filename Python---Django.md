@@ -19,9 +19,12 @@ python manage.py sqlmigrate myapp 0001_initial
 ```
 
 ### Reference
-* https://scotch.io/tutorials/build-your-first-python-and-django-application
-* http://dokelung-blog.logdown.com/posts/220283-django-note-2-views-and-urls
-* https://github.com/twtrubiks/django-tutorial
+* office site
+  * https://docs.djangoproject.com/en/2.0/
+* learning
+  * https://scotch.io/tutorials/build-your-first-python-and-django-application
+  * http://dokelung-blog.logdown.com/posts/220283-django-note-2-views-and-urls
+  * https://github.com/twtrubiks/django-tutorial
 * convert to pdf
   * https://www.codingforentrepreneurs.com/blog/html-template-to-pdf-in-django/
 * send the email
