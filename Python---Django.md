@@ -29,3 +29,4 @@ python manage.py sqlmigrate myapp 0001_initial
   * https://www.codingforentrepreneurs.com/blog/html-template-to-pdf-in-django/
 * send the email
   * https://stackoverflow.com/questions/2457906/sending-emails-with-attachment-in-django
+  * https://simpleisbetterthancomplex.com/tutorial/2016/06/13/how-to-send-email.html
