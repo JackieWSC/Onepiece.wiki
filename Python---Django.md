@@ -30,3 +30,4 @@ python manage.py sqlmigrate myapp 0001_initial
 * send the email
   * https://stackoverflow.com/questions/2457906/sending-emails-with-attachment-in-django
   * https://simpleisbetterthancomplex.com/tutorial/2016/06/13/how-to-send-email.html
+  * https://sendgrid.com/docs/Integrate/Frameworks/django.html
