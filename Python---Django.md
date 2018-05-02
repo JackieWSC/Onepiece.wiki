@@ -12,6 +12,26 @@ python manage.py migrate restaurants 0001 // if <1.7 - python manage.py syncdb
 ```
 restaurant = models.ForeignKey(Restaurant, on_delete=models.PROTECT)
 ```
+### Command used to check and create database
+```
+>> python manage.py check
+System check identified no issues (0 silenced).
+
+>> python manage.py makemigrations xxx # xxx is apps name
+Migrations for 'verity':
+  verity/migrations/0001_initial.py
+    - Create model CaseStatus
+    - Create model RefereesDetails
+    - Create model RefereesMain
+    - Add field main to refereesdetails
+    - Add field details to casestatus
+
+>> python manage.py migrate xxx 0001
+Operations to perform:
+  Apply all migrations: verity
+Running migrations:
+  Applying verity.0001_initial... OK
+```
 
 ### SQL management
 ```
