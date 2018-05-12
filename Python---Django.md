@@ -1,7 +1,7 @@
 # Django 2.0
 ### ToDo
 * show multi form on same page and able to update each
-  * add the field in form to let view identify which form is updated
+  * [done - 2h] add the field in form to let view identify which form is updated
 
 ### Common Command
 ```
