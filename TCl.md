@@ -117,7 +117,8 @@ puts "file:$filename"
 
 regsub "zip" $filename "csv" csv
 puts "csv:$csv"
-=============================================
+
+output:
 testing the regex
 Fetching /remote/ftp/path/file.zip to /local/dir/file/zip  
 connecting to ftp...
