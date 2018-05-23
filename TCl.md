@@ -80,3 +80,59 @@ output:
 853113600
 86400
 ```
+
+# string
+```tcl
+set message "testing the regex\nFetching /remote/ftp/path/file.zip to /local/dir/file/zip \
+         \nconnecting to ftp..."
+
+set target "testing the regex*"
+   
+puts $message
+set y [string match $target $message]
+puts "y:$y"
+
+set msgList [split $message "\n"]
+
+foreach msg $msgList {
+    puts "$msg"
+}
+
+set x [lsearch $msgList Fetching*]
+puts "x:$x"
+
+set y [string match $target $message]
+puts "y:$y"
+
+
+set row [lindex $msgList $x]
+puts "row:$row"
+
+set result [regexp {Fetching (/[^/]+)} $row match sub1]
+puts "match:$match $sub1"
+
+set word [split $row " "]
+set filename [file tail [lindex $word 1]]
+puts "file:$filename"
+
+regsub "zip" $filename "csv" csv
+puts "csv:$csv"
+=============================================
+testing the regex
+Fetching /remote/ftp/path/file.zip to /local/dir/file/zip  
+connecting to ftp...
+y:1
+testing the regex
+Fetching /remote/ftp/path/file.zip to /local/dir/file/zip  
+connecting to ftp...
+x:1
+y:1
+row:Fetching /remote/ftp/path/file.zip to /local/dir/file/zip  
+match:Fetching /remote /remote
+file:file.zip
+csv:file.csv
+```
+
+
+# Reference
+* https://www.tcl.tk/man/tcl8.5/tutorial/tcltutorial.html
