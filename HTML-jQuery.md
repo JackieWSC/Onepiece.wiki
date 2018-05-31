@@ -14,3 +14,13 @@
   $(".test").hide() // hides all elements with class="test"
   $("#test").hide() // hides the elements with id="test"
 ```
+* id vs class vs name
+  * id should be unique in the page
+  * id and class are primarily used for css and javascript
+  * name do not have to be unique, and can be used to group elements together such as radio buttons and checkboxes
+  * name attribute is used for posting
+  * name mainly use in form
+  * reference
+    * https://stackoverflow.com/questions/7470268/html-input-name-vs-id
+    * https://www.kirupa.com/html5/naming_via_class_id_name.htm
+    
