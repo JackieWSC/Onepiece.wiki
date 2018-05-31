@@ -1,5 +1,3 @@
-Welcome to the Onepiece wiki!
-
 # Python
 * [Django](/JackieWSC/Onepiece/wiki/Python---Django)
 * [Pandas](/JackieWSC/Onepiece/wiki/Python---Pandas)
