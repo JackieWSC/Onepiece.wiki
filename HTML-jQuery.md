@@ -24,3 +24,6 @@
     * https://stackoverflow.com/questions/7470268/html-input-name-vs-id
     * https://www.kirupa.com/html5/naming_via_class_id_name.htm
     
+* Reference
+  * http://api.jquery.com/closest/#closest-selector-context
+  * https://www.w3schools.com/Jquery/jquery_traversing_filtering.asp
