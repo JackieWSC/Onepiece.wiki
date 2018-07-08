@@ -57,6 +57,31 @@ BUG_REPORT_URL="http://www.raspbian.org/RaspbianBugs"
 pi@raspberrypi:~ $ node -v
 v6.12.0
 ```
+# PM2
+```
+PM2 is a Production Process Manager for Node.js applications
+                     with a built-in Load Balancer.
+
+                Start and Daemonize any application:
+                $ pm2 start app.js
+
+                Load Balance 4 instances of api.js:
+                $ pm2 start api.js -i 4
+
+                Monitor in production:
+                $ pm2 monitor
+
+                Make pm2 auto-boot at server restart:
+                $ pm2 startup
+
+                To go further checkout:
+                http://pm2.io/
+```
+
+# Start Magic Mirroe
+```
+We're ready! Run DISPLAY=:0 npm start from the ~/MagicMirror directory to start your MagicMirror.
+```
 
 # Blynk an LED on Raspberry Pi
 ## Node.js
