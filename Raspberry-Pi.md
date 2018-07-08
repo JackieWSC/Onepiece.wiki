@@ -51,6 +51,13 @@ BUG_REPORT_URL="http://www.raspbian.org/RaspbianBugs"
   * command+k
   * vnc://192.168.31.168:5901
 
+# Node JS on Raspberry Pi
+  * nodejs is installed on raspbian
+```
+pi@raspberrypi:~ $ node -v
+v6.12.0
+```
+
 # Blynk an LED on Raspberry Pi
 ## Node.js
 * We don't support BLE of Raspberry Pi 3 >.<
