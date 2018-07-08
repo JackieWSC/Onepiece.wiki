@@ -11,6 +11,10 @@
   * Download the NOOBS from https://www.raspberrypi.org/downloads/noobs/
   * Format the SD class from https://www.raspberrypi.org/learning/software-guide/quickstart/
   * Unzip the NOOBS_v2_4_4.zip and copy the files inside the NOOBS_v2_4_4 folder to SD card
+  * NOOBS is not an OS. It is an OS installer that allow you to install
+    * Raspbian
+    * Pidora
+    * Windows 10
 
 ## Start the box
 * Connect the HDMI, Keyboard, Mouse, LAN and Power Adapter
