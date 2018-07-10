@@ -35,6 +35,12 @@ We're ready! Run DISPLAY=:0 npm start from the ~/MagicMirror directory to start 
 * https://magicmirror.builders/
 * https://www.magicmirrorcentral.com/complete-raspberry-pi-magic-mirror-tutorial/
 
+## Tools
+* Etcher
+  * https://etcher.io/
+* VNC
+  * https://www.realvnc.com/en/connect/download/viewer/
+
 ## Target
 * Magic Mirror
 * Use in morning
