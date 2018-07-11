@@ -43,6 +43,8 @@ We're ready! Run DISPLAY=:0 npm start from the ~/MagicMirror directory to start 
   * https://www.realvnc.com/en/connect/download/viewer/
 * Clock setting
   * https://github.com/MichMich/MagicMirror/tree/master/modules/default/clock
+* Bus
+  * https://github.com/winstonma/MMM-HK-KMB
 
 ## Target
 * Magic Mirror
