@@ -29,6 +29,7 @@ PM2 is a Production Process Manager for Node.js applications
 ```
 We're ready! Run DISPLAY=:0 npm start from the ~/MagicMirror directory to start your MagicMirror.
 ```
+* pm2 start MagicMirror
 
 ## Reference
 * https://github.com/MichMich/MagicMirror
@@ -40,6 +41,8 @@ We're ready! Run DISPLAY=:0 npm start from the ~/MagicMirror directory to start 
   * https://etcher.io/
 * VNC
   * https://www.realvnc.com/en/connect/download/viewer/
+* Clock setting
+  * https://github.com/MichMich/MagicMirror/tree/master/modules/default/clock
 
 ## Target
 * Magic Mirror
