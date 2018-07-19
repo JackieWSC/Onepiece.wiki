@@ -31,6 +31,9 @@ We're ready! Run DISPLAY=:0 npm start from the ~/MagicMirror directory to start 
 ```
 * pm2 start MagicMirror
 
+## Config
+* MagicMirror/config/config.js
+
 ## Reference
 * https://github.com/MichMich/MagicMirror
 * https://magicmirror.builders/
