@@ -30,6 +30,7 @@ PM2 is a Production Process Manager for Node.js applications
 We're ready! Run DISPLAY=:0 npm start from the ~/MagicMirror directory to start your MagicMirror.
 ```
 * pm2 start MagicMirror
+* pm2 stop MagicMirror
 
 ## Config
 * MagicMirror/config/config.js
