@@ -91,3 +91,5 @@ const styles = StyleSheet.create({
 # Reference
 * [create-react-native-app](https://github.com/react-community/create-react-native-app/blob/master/react-native-scripts/template/README.md)
 * [react-native-introduction](https://www.appcoda.com.tw/react-native-introduction/)
+* [more-resources](https://facebook.github.io/react-native/docs/more-resources)
+* [getting-started](https://facebook.github.io/react-native/docs/getting-started.html)
