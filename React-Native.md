@@ -93,6 +93,7 @@ const styles = StyleSheet.create({
 * Install "Nuclide"
   * Atom -> Preference -> Setting -> Install
   * Install Packages "Nuclide" (0.333.0)
+  * Able to find the "Nuclide" on Aton menu
 
 # Reference
 * [create-react-native-app](https://github.com/react-community/create-react-native-app/blob/master/react-native-scripts/template/README.md)
