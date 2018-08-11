@@ -12,7 +12,7 @@
 
 # Create the project
   * ```react-native init BookSearch```
-# you able to find the BookSearch.xcodeproj
+  * you able to find the BookSearch.xcodeproj
 ```
 To run your app on iOS:
    cd /Users/Scity/Desktop/Programming/github/Onepiece/reactNative/BookSearch
