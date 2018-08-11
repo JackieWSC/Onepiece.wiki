@@ -1,4 +1,4 @@
-# React Native
+# React Native (0.56)
 * Learn once, write anywhere
 * for iOS and Android application development
 
@@ -87,6 +87,12 @@ const styles = StyleSheet.create({
 # Node.js command
 * Check version
   * ```node -v```
+
+# Atom Text Editor
+* Download Atom from website [atom.io](https://atom.io/)
+* Install "Nuclide"
+  * Atom -> Preference -> Setting -> Install
+  * Install Packages "Nuclide" (0.333.0)
 
 # Reference
 * [create-react-native-app](https://github.com/react-community/create-react-native-app/blob/master/react-native-scripts/template/README.md)
