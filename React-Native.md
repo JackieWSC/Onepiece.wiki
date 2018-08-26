@@ -83,6 +83,10 @@ const styles = StyleSheet.create({
 });
 ```
 
+# Debug
+* use alert(this.state.name) to pop the window
+* use console.log(this.state.name) to print the message on chrome console
+* user debugger to set the break point
 
 # Node.js command
 * Check version
