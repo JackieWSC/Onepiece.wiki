@@ -2,6 +2,7 @@
 * [Django](/JackieWSC/Onepiece/wiki/Python---Django)
 * [Pandas](/JackieWSC/Onepiece/wiki/Python---Pandas)
 * [Flask](/JackieWSC/Onepiece/wiki/Python---Flask)
+* [Matplot](/JackieWSC/Onepiece/wiki/Python---Matplot)
 
 # TCL Script
 * [TCL](/JackieWSC/Onepiece/wiki/TCL)
