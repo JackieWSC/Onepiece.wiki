@@ -3,7 +3,18 @@
 * show multi form on same page and able to update each
   * [done - 2h] add the field in form to let view identify which form is updated
 
-### Common Command
+
+### 2.1 Command
+* Create project "monitorapi"
+  * ```django-admin startproject monitorapi```
+* Create application "stocksapi" under the project 
+  * ```python manage.py startapp stocksapi```
+* Create "templates" folder
+  * ```md templates```
+* Create "static" folder
+  * ```md static```
+
+### 2.0 Command
 ```
 python manage.py runserver
 python manage.py shell
@@ -11,6 +22,7 @@ python manage.py check // if <1.7 - python manage.py validate
 python manage.py makemigrations restaurants // if <1.7 - python manage.py sqlall restaurants
 python manage.py migrate restaurants 0001 // if <1.7 - python manage.py syncdb
 ```
+
 ### ForeignKey
 ```
 restaurant = models.ForeignKey(Restaurant, on_delete=models.PROTECT)
