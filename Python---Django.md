@@ -4,15 +4,62 @@
   * [done - 2h] add the field in form to let view identify which form is updated
 
 
-### 2.1 Command
+### 2.1 setup
+## Create Project and Application
 * Create project "monitorapi"
   * ```django-admin startproject monitorapi```
 * Create application "stocksapi" under the project 
   * ```python manage.py startapp stocksapi```
 * Create "templates" folder
-  * ```md templates```
+  * ```mkdir templates```
 * Create "static" folder
-  * ```md static```
+  * ```mkdir static```
+* Sync with database
+  * ```python manage.py makemigrations```
+  * ```python manage.py migrate```
+## Env setup
+* Add the application "stocksapi" to settings.py
+```
+# fiie:monitorapi/monitorapi/settings.py
+# Application definition
+
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'stocksapi', # new added application
+]
+```
+* setup the directory of TEMPLATES
+```
+TEMPLATES = [
+    {
+        'BACKEND': 'django.template.backends.django.DjangoTemplates',
+        'DIRS': [os.path.join(BASE_DIR, 'templates')], # add templates path
+        'APP_DIRS': True,
+        'OPTIONS': {
+            'context_processors': [
+                'django.template.context_processors.debug',
+                'django.template.context_processors.request',
+                'django.contrib.auth.context_processors.auth',
+                'django.contrib.messages.context_processors.messages',
+            ],
+        },
+    },
+]
+
+```
+* setup the static folder path
+```
+STATIC_URL = '/static/'
+STATICFILES_DIRS = [os.path.join(BASE_DIR, 'static')] # added static path
+
+```
+## urls.py setup
+
 
 ### 2.0 Command
 ```
