@@ -59,6 +59,34 @@ STATICFILES_DIRS = [os.path.join(BASE_DIR, 'static')] # added static path
 
 ```
 ## urls.py setup
+```python
+urlpatterns = [
+    path('', views.index),
+    path('index', views.index),
+    path('threeday/<int:district>/', views.threeday),
+    path('admin/', admin.site.urls),
+]
+```
+## views.py setup
+```
+def threeday(request, district=None):
+    global df
+    columns = ['Date Time',
+               'Weekday',
+               'Weather',
+               'Templature',
+               'Temp 2',
+               'wind',
+               'direction',
+               'humitly',
+               'rainning',
+               'conform']
+
+    df = pandas.DataFrame(columns=columns)
+    createDF(district)
+    json = df.to_json(orient='records', force_ascii=False)
+    return HttpResponse(json)
+```
 
 
 ### 2.0 Command
