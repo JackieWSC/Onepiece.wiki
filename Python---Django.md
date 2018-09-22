@@ -19,7 +19,7 @@
   * ```python manage.py migrate```
 ## Env setup
 * Add the application "stocksapi" to settings.py
-```
+```python
 # fiie:monitorapi/monitorapi/settings.py
 # Application definition
 
@@ -34,7 +34,7 @@ INSTALLED_APPS = [
 ]
 ```
 * setup the directory of TEMPLATES
-```
+```python
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
@@ -53,7 +53,7 @@ TEMPLATES = [
 
 ```
 * setup the static folder path
-```
+```python
 STATIC_URL = '/static/'
 STATICFILES_DIRS = [os.path.join(BASE_DIR, 'static')] # added static path
 
@@ -127,6 +127,48 @@ Running migrations:
 ```
 python manage.py sqlmigrate myapp 0001_initial
 ```
+
+### Upload to heroku
+* create a working dir with virtual
+```
+virtualenv herokuenv
+cd herokuenv
+source bin/activate
+```
+* install Django and other package
+```
+pip install django
+pip install dj-database-url dj-static gunicorn psycopg2
+pip install beautifulsoup4 pandas requests
+```
+* heroku base on defined package in requirements.txt to setup the environment
+```
+cd monitorapi_heroku
+pip freeze > requirements.txt
+```
+* heroku require Procfile to indicate the method to run the website, create Procfile inside monitorapi_heroku folder
+```
+web: gunicorn --pythonpath monitorapi monitorapi.wsgi
+```
+* heroku base on the defined python version in runtime.txt to setup the environment, create runtime.txt inside monitorapi_heroku folder
+```
+python-3.6.5
+```
+* It betters to create another setting file for heroku, as the environment on heroku is different with local development machine, create prod_settings.py in monitorapi folder which contains settings.py
+```python
+from .settings import *
+STATIC_ROOT = 'staticfiles'
+SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
+ALLOWED_HOSTS = ['monitorapi.herokuapp.com','*']
+DEBUG = False
+``` 
+* Create .gitignore file to save the space on heroku, we don't want to upload files like *.pyc to heroku
+```
+*.pyc
+__pycache__
+staticfiles
+```
+
 
 ### Reference
 * office site
