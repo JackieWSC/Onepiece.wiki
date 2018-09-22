@@ -128,7 +128,7 @@ Running migrations:
 python manage.py sqlmigrate myapp 0001_initial
 ```
 
-### Upload to heroku
+### heroku Setup
 * create a working dir with virtual
 ```
 virtualenv herokuenv
@@ -168,7 +168,28 @@ DEBUG = False
 __pycache__
 staticfiles
 ```
+* Update the wsgi.py for heroku
+```python
+import os
 
+from django.core.wsgi import get_wsgi_application
+from dj_static import Cling
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'monitorapi.settings')
+
+application = Cling(get_wsgi_application())
+```
+
+### Upload to heroku
+```
+heroku login
+git init
+heroku git:remote -a monitorapi
+heroku config:set DJANGO_SETTINGS_MODULE= monitorapi.prod_settings
+heroku config:set DISABLE_COLLECTSTATIC=1
+git add .
+git commit -m "init commit"
+git push heroku master
+```
 
 ### Reference
 * office site
