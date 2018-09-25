@@ -194,6 +194,8 @@ git push heroku master
 ### Reference
 * office site
   * https://docs.djangoproject.com/en/2.0/
+* scheduler
+  * https://medium.com/@kevin.michael.horan/scheduling-tasks-in-django-with-the-advanced-python-scheduler-663f17e868e6
 * learning
   * https://scotch.io/tutorials/build-your-first-python-and-django-application
   * http://dokelung-blog.logdown.com/posts/220283-django-note-2-views-and-urls
