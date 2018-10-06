@@ -228,6 +228,7 @@ DROP DATABASE testdb;
 ```
 pip install psyconpg2
 
+# update the database setting in settings.py
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
