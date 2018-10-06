@@ -224,7 +224,15 @@ DROP DATABASE testdb;
 * Install pgadmin tools (pgAdmin 4) to manage database via UI
 * Local setup
 ```
+# setup the url link
 export DATABASE_URL=postgres://$(whoami)
+
+# pull the database form heroku to local
+heroku pg:pull DATABASE_URL herokulocaldb --app monitorapi
+
+# push the database form local to herku
+heroku pg:push herokulocaldb DATABASE_URL --app monitorapi
+
 ```
 
 ## Postgres Setting in Django
