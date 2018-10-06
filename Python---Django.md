@@ -190,6 +190,40 @@ git add .
 git commit -m "init commit"
 git push heroku master
 ```
+### Heroku Postgres
+* SQL database service
+* Hobby Dev is free to use
+* Install PostgreSQL 10 ([postgresapp](https://postgresapp.com/)) on mac, there are 3 database in default
+  * postgres
+  * user
+  * template1
+* create the database for app
+```
+psql -U postgres
+\list
+CREATE DATABASE testdb;
+DROP DATABASE testdb;
+\ connect testdb;
+
+```
+* Install pgadmin tools to manage database via UI
+
+## Postgres Setting in Django
+* to connect to a postgreSQL server with python, it needs to install the psycopg2 library:
+```
+pip install psyconpg2
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psyconpg2',
+        'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+        'USER': 'Scity',
+        'PASSWORD': '',
+        'HOST': 'localhost',
+        'PORT': '5432'
+    }
+}
+```
 
 ### Reference
 * office site
