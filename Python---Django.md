@@ -222,6 +222,10 @@ DROP DATABASE testdb;
 
 ```
 * Install pgadmin tools (pgAdmin 4) to manage database via UI
+* Local setup
+```
+export DATABASE_URL=postgres://$(whoami)
+```
 
 ## Postgres Setting in Django
 * to connect to a postgreSQL server with python, it needs to install the psycopg2 library:
