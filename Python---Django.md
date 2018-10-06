@@ -215,14 +215,19 @@ pip install psyconpg2
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.postgresql_psyconpg2',
-        'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME': 'testdb',
         'USER': 'Scity',
         'PASSWORD': '',
         'HOST': 'localhost',
         'PORT': '5432'
     }
 }
+
+# create all of the djangop tables (around 10 tables) on new database
+python manage.py migrate 
+
+
 ```
 
 ### Reference
