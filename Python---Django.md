@@ -128,6 +128,21 @@ Running migrations:
 python manage.py sqlmigrate myapp 0001_initial
 ```
 
+### Admin Dashboard
+```
+# setup the super user to login the admin page
+python manage.py createsuperuser
+
+# update the admin.py
+from django.contrib import admin
+
+# Register your models here.
+from stocksapi.models import Visitor
+
+class VisitorAdmin(admin.ModelAdmin):
+    list_display = ('date_time','latency')
+```
+
 ### heroku Setup
 * create a working dir with virtual
 ```
