@@ -1,4 +1,4 @@
-# Django 2.0
+# Django 2.1
 ### ToDo
 * show multi form on same page and able to update each
   * [done - 2h] add the field in form to let view identify which form is updated
@@ -88,16 +88,6 @@ def threeday(request, district=None):
     return HttpResponse(json)
 ```
 
-
-### 2.0 Command
-```
-python manage.py runserver
-python manage.py shell
-python manage.py check // if <1.7 - python manage.py validate
-python manage.py makemigrations restaurants // if <1.7 - python manage.py sqlall restaurants
-python manage.py migrate restaurants 0001 // if <1.7 - python manage.py syncdb
-```
-
 ### ForeignKey
 ```
 restaurant = models.ForeignKey(Restaurant, on_delete=models.PROTECT)
@@ -131,7 +121,10 @@ python manage.py sqlmigrate myapp 0001_initial
 ### Admin Dashboard
 ```
 # setup the super user to login the admin page
-python manage.py createsuperuser
+python manage.py createsuperuser <user_name>
+
+# setup password for super user to login the admin page
+python manage.py changepassword <user_name>
 
 # update the admin.py
 from django.contrib import admin
