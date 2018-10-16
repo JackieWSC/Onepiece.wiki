@@ -19,7 +19,7 @@
   * Install rails
     * ```gem install rails --no-ri --no-rdoc ```
   * Check the rails version
-    *```rails --version```
+    * ```rails --version```
 
 ## Create New Rails application
 * ```rails new test_app```
