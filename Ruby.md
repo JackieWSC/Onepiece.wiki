@@ -10,6 +10,8 @@
 * Install Ruby
   * Install RVM first
     * ```\curl -L https://get.rvm.io | bash -s stable```
+  * Start using RVM
+   * ```source /Users/Scity/.rvm/scripts/rvm```
   * Verify the RVM is installed 
     * ``` rvm | head -n 1```
   * Install ruby
