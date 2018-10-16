@@ -22,9 +22,15 @@
     * ```rails --version```
 
 ## Create New Rails application
-* ```rails new test_app```
+* ```rails new test_app``` or
+* ```rails new myapp --database=postgresql```
 * ```cd test_app```
 * ```bundle exec rails server```
+
+## An error occurred while installing pg 
+* Install postgresql first
+* ```brew install postgresql```
+* ```gem install pg```
 
 
 
