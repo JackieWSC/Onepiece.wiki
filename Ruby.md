@@ -30,8 +30,10 @@
   * ```sudo apt-get install -y libyaml-dev libsqlite3-dev sqlite3```
   * ```sudo apt-get install -y libxml2-dev libxslt-dev```
   * ```sudo apt-get install -y autoconf automake libtool bison```
+* Create gpg key first
 * Install RVM
-  * ```curl -L get.rvm.io | bash -s stable --rails```
+  * ```curl -L get.rvm.io | bash -s stable --rails``` or
+  * ```command curl -sSL https://rvm.io/mpapis.asc | gpg --import -```
 * Run RVM
   * ```source~/.rvm/scripts/rvm```
 * Test the Installations
