@@ -9,7 +9,7 @@
   * ```/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```
 * Install Ruby
   * Install RVM first
-    * ```\curl -L https://get.rvm.io | bash -s stable'''
+    * ```\curl -L https://get.rvm.io | bash -s stable```
   * Verify the RVM is installed 
     * ``` rvm | head -n 1```
   * Install ruby
