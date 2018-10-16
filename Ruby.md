@@ -23,7 +23,8 @@
 
 ## Create New Rails application
 * ```rails new test_app```
-
+* ```cd test_app```
+* ```bundle exec rails server```
 
 
 
