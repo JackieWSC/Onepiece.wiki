@@ -31,7 +31,12 @@
   * ```sudo apt-get install -y libxml2-dev libxslt-dev```
   * ```sudo apt-get install -y autoconf automake libtool bison```
 * Install RVM
+  * ```curl -L get.rvm.io | bash -s stable --rails```
 * Run RVM
+  * ```source~/.rvm/scripts/rvm```
+* Test the Installations
+  * ```ruby -v```
+  * ```rails -v```
 
 ## Create New Rails application
 * ```rails new test_app``` or
