@@ -15,7 +15,7 @@
   * Verify the RVM is installed 
     * ``` rvm | head -n 1```
   * Install ruby
-    * ```rvm user ruby --install --default```
+    * ```rvm use ruby --install --default```
   * Install rails
     * ```gem install rails --no-ri --no-rdoc ```
   * Check the rails version
