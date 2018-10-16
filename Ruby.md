@@ -21,6 +21,18 @@
   * Check the rails version
     * ```rails --version```
 
+## Installation on Raspberry Pi 3
+* update the package index
+  * ```sudo apt-get update```
+* retrieve the SSL package, SQL database package```
+  * ```sudo apt-get install -y git curl zlib1g-dev subversion```
+  * ```sudo apt-get install -y openssl libreadline6-dev git-core zlib1g libssl-dev```
+  * ```sudo apt-get install -y libyaml-dev libsqlite3-dev sqlite3```
+  * ```sudo apt-get install -y libxml2-dev libxslt-dev```
+  * ```sudo apt-get install -y autoconf automake libtool bison```
+* Install RVM
+* Run RVM
+
 ## Create New Rails application
 * ```rails new test_app``` or
 * ```rails new myapp --database=postgresql```
