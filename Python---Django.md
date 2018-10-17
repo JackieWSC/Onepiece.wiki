@@ -228,6 +228,16 @@ heroku pg:push herokulocaldb DATABASE_URL --app monitorapi
 
 ```
 
+## How to update the model on heroku
+* Updated the modeles.py, e.g. updated fields or add new table
+* use ```python manage.py makemigrations``` to generate the file (stocksapi/migrations/0001_initial.py) under migrations
+* Check in the file
+* ```git add stocksapi/migrations/0001_initial.py```
+* ```git commit -m "Added new migration file"
+* ```git push heroku master```
+* Let heroku create the table remotely on remote Heroku Postgres
+* ```heroku run python manage.py migrate```
+
 ## Postgres Setting in Django
 * to connect to a postgreSQL server with python, it needs to install the psycopg2 library:
 ```
