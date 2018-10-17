@@ -233,7 +233,7 @@ heroku pg:push herokulocaldb DATABASE_URL --app monitorapi
 * use ```python manage.py makemigrations``` to generate the file (stocksapi/migrations/0001_initial.py) under migrations
 * Check in the file
 * ```git add stocksapi/migrations/0001_initial.py```
-* ```git commit -m "Added new migration file"
+* ```git commit -m Added "new migration file"```
 * ```git push heroku master```
 * Let heroku create the table remotely on remote Heroku Postgres
 * ```heroku run python manage.py migrate```
