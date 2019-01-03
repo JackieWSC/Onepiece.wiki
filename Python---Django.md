@@ -301,5 +301,6 @@ application = Cling(get_wsgi_application())
   * https://sendgrid.com/docs/Integrate/Frameworks/django.html
 * fixed the admin page broken issue
   * https://pypi.org/project/dj-static/
+  * https://stackoverflow.com/questions/10308985/django-on-heroku-broken-admin-static-files
 * other
   * https://www.codementor.io/lakshminp/handling-multiple-forms-on-the-same-page-in-django-fv89t2s3j
