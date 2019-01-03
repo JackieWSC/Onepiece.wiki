@@ -269,6 +269,16 @@ python manage.py migrate
 > cd monitorapi_heroku
 > pip freeze > requirements.txt
 
+Edit the settings.py files:
+STATIC_ROOT = 'staticfiles'
+STATIC_URL = '/static/'
+
+Edit the wsgi.py
+from django.core.wsgi import get_wsgi_application
+from dj_static import Cling
+
+application = Cling(get_wsgi_application())
+
 ```
 
 ### Reference
