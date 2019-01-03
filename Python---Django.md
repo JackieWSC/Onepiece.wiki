@@ -263,6 +263,7 @@ python manage.py migrate
 ## Fixed the admin page broken issue on Heroku
 * deploying to Heroku without using whitenoise (which I would suggest), definitely use dj_static
   * https://pypi.python.org/pypi/dj-static!
+* Turn on the debug mode on production (heroku)
 ```
 > source bin/activate
 > pip install dj-static
