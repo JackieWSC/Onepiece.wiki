@@ -258,6 +258,16 @@ DATABASES = {
 # create all of the djangop tables (around 10 tables) on new database
 python manage.py migrate 
 
+```
+
+## Fixed the admin page broken issue on Heroku
+* deploying to Heroku without using whitenoise (which I would suggest), definitely use dj_static
+  * https://pypi.python.org/pypi/dj-static!
+```
+> source bin/activate
+> pip install dj-static
+> cd monitorapi_heroku
+> pip freeze > requirements.txt
 
 ```
 
@@ -279,5 +289,7 @@ python manage.py migrate
   * https://stackoverflow.com/questions/2457906/sending-emails-with-attachment-in-django
   * https://simpleisbetterthancomplex.com/tutorial/2016/06/13/how-to-send-email.html
   * https://sendgrid.com/docs/Integrate/Frameworks/django.html
+* fixed the admin page broken issue
+  * https://pypi.org/project/dj-static/
 * other
   * https://www.codementor.io/lakshminp/handling-multiple-forms-on-the-same-page-in-django-fv89t2s3j
