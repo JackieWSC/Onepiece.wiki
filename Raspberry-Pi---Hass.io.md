@@ -11,6 +11,8 @@
 
 ## Setup
 * Create Name, Username and Password on the Home Assistant Page
+
+## Addon
 * Add Configurator
   * Menu > Hass.io > ADD-ON STORE > Configurator > Install
   * Wait for the config come out, create the username and password and save
@@ -23,8 +25,20 @@
 ```
   * click START and use the OPEN WEB UI to open the apps with username and password
 
+* Add Configurator
+  * Menu > Hass.io > ADD-ON STORE > SSH server > Install
+  * Wait for the config come out, create the authorized_keys and save
+```
+{
+  "authorized_keys": [
+    "ssh-rsa AKDJD3839...== my-key"
+  ],
+  "password": ""
+}
+```
 
 ## Reference
 * https://www.home-assistant.io/hassio/installation/
 * https://www.balena.io/etcher/?ref=etcher_menu
 * https://www.youtube.com/watch?v=qnCRcGTznXs&t=163s
+* https://www.youtube.com/watch?v=L7PCPQYwspo
