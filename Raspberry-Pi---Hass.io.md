@@ -27,3 +27,4 @@
 ## Reference
 * https://www.home-assistant.io/hassio/installation/
 * https://www.balena.io/etcher/?ref=etcher_menu
+* https://www.youtube.com/watch?v=qnCRcGTznXs&t=163s
