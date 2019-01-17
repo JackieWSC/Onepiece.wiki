@@ -11,6 +11,18 @@
 
 ## Setup
 * Create Name, Username and Password on the Home Assistant Page
+* Add Configurator
+  * Menu > Hass.io > ADD-ON STORE > Configurator > Install
+  * Wait for the config come out, create the username and password and save
+```
+{
+  "username": "admin",
+  "password": null,
+  ...
+}
+```
+  * click START and use the OPEN WEB UI to open the apps with username and password
+
 
 ## Reference
 * https://www.home-assistant.io/hassio/installation/
