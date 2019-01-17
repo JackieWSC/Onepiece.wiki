@@ -12,6 +12,10 @@
 ## Setup
 * Create Name, Username and Password on the Home Assistant Page
 
+## Homekit setup
+* Home assistant support homekit since 0.64
+* So it can be controlled from Apple’s Home app and Siri
+
 ## Addon
 * Add Configurator
   * Menu > Hass.io > ADD-ON STORE > Configurator > Install
