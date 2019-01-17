@@ -15,6 +15,29 @@
 ## Homekit setup
 * Home assistant support homekit since 0.64
 * So it can be controlled from Apple’s Home app and Siri
+```
+homekit:
+  filter:
+    include_domains:
+      - alarm_control_panel
+      - light
+      - media_player
+  entity_config:
+    alarm_control_panel.home:
+      code: 1234
+    light.kitchen_table:
+      name: Kitchen Table Light
+    lock.front_door:
+      code: 1234
+    media_player.living_room:
+      feature_list:
+        - feature: on_off
+        - feature: play_pause
+        - feature: play_stop
+        - feature: toggle_mute
+    switch.bedroom_outlet:
+      type: outlet
+```
 
 ## Addon
 * Add Configurator
