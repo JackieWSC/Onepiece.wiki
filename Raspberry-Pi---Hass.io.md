@@ -39,6 +39,10 @@ homekit:
       type: outlet
 ```
 
+## Apple TV setup
+* Service > apple_tv.apple_tv_scan > find the info on the first page
+* Service > apple_tv.apple_tv_authenticate > enter the entity "media_player.apple_tv" > call apple tv
+
 ## Addon
 * Add Configurator
   * Menu > Hass.io > ADD-ON STORE > Configurator > Install
