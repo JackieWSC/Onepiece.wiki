@@ -46,6 +46,14 @@ homekit:
 * Get the Credentials
   * Service > apple_tv.apple_tv_authenticate > input the entity "media_player.apple_tv"
   * call apple tv
+```
+apple_tv:
+  - host: IP_1
+    login_id: LOGIN_ID_1
+    name: NAME_1
+    start_off: START_OFF_1
+    credentials: CREDENTIALS_1
+```
 
 ## Addon
 * Add Configurator
