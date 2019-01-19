@@ -46,8 +46,8 @@ homekit:
 * Get the Credentials
   * Service > apple_tv.apple_tv_authenticate > input the entity "media_player.apple_tv"
   * call apple tv
-```
-configuration.yaml
+```python
+# configuration.yaml
 apple_tv:
   - host: IP_1
     login_id: LOGIN_ID_1
@@ -57,8 +57,9 @@ apple_tv:
 ```
 
 ### Home Assistant Info setup
-```
-configuration.yaml
+* Setup the Location,time zone
+```python
+# configuration.yaml
 homeassistant:
   # Name of the location where Home Assistant is running
   name: Scity's Home
@@ -78,8 +79,8 @@ homeassistant:
 ### Customization
 * Allow you to name the device on font page
 * Allow you to show on/off the device on the font page
-```
-customize.yaml
+```python
+# customize.yaml
 device_tracker.34_7c_25_b4_00_1e:
   friendly_name: Apple Watch
 sensor.miwifi_router_bytes_received:
