@@ -97,7 +97,8 @@ apple_tv:
 ```
 
 ## Reference
-* https://www.home-assistant.io/hassio/installation/
-* https://www.balena.io/etcher/?ref=etcher_menu
-* https://www.youtube.com/watch?v=qnCRcGTznXs&t=163s
-* https://www.youtube.com/watch?v=L7PCPQYwspo
+* [hassio installation](https://www.home-assistant.io/hassio/installation/)
+* [etcher](https://www.balena.io/etcher/?ref=etcher_menu)
+* youtube
+  * [Home Assistant - Hass.io (Powered by HassOS) beginner's guide](https://www.youtube.com/watch?v=qnCRcGTznXs&t=163s)
+  * [Setting Up the SSH Add On - HassIO](https://www.youtube.com/watch?v=L7PCPQYwspo)
