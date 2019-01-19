@@ -75,6 +75,18 @@ homeassistant:
   # Customization file
   customize: !include customize.yaml
 ```
+### Customization
+* Allow you to name the device on font page
+* Allow you to show on/off the device on the font page
+```
+customize.yaml
+device_tracker.34_7c_25_b4_00_1e:
+  friendly_name: Apple Watch
+sensor.miwifi_router_bytes_received:
+  hidden: true
+sensor.miwifi_router_bytes_sent:
+  hidden: true
+```
 
 ## Addon
 ### Configurator
