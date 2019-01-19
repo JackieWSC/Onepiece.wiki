@@ -14,8 +14,8 @@
 * Create Name, Username and Password on the Home Assistant Page
 * Home assistant support homekit since 0.64
 * So it can be controlled from Apple’s Home app and Siri
-```
-configuration.yaml
+```python
+# configuration.yaml
 homekit:
   filter:
     include_domains:
