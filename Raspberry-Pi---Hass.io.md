@@ -9,10 +9,8 @@
 * Wait for 10 mins
 * Access http://hassio.local:8123 for further setup
 
-## Setup
-* Create Name, Username and Password on the Home Assistant Page
-
 ## Homekit setup
+* Create Name, Username and Password on the Home Assistant Page
 * Home assistant support homekit since 0.64
 * So it can be controlled from Apple’s Home app and Siri
 ```
@@ -56,7 +54,7 @@ apple_tv:
 ```
 
 ## Addon
-* Add Configurator
+### Configurator
   * Menu > Hass.io > ADD-ON STORE > Configurator > Install
   * Wait for the config come out, create the username and password and save
 ```
@@ -68,7 +66,7 @@ apple_tv:
 ```
   * click START and use the OPEN WEB UI to open the apps with username and password
 
-* Add SSH server
+### SSH server
   * Allow ssh remote from other computer
   * Menu > Hass.io > ADD-ON STORE > SSH server > Install
   * Wait for the config come out, create the authorized_keys and save
