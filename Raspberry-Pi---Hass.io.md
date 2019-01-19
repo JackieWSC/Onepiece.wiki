@@ -49,15 +49,15 @@ homekit:
 ```python
 # configuration.yaml
 apple_tv:
-  - host: IP_1
-    login_id: LOGIN_ID_1
-    name: NAME_1
-    start_off: START_OFF_1
-    credentials: CREDENTIALS_1
+  - host: '192.168.31.243'
+    login_id: 'login_id'
+    name: 'Apple TV'
+    start_off: true
+    credentials: 'credentials'
 ```
 
 ### Home Assistant Info setup
-* Setup the Location,time zone
+* Setup the Location, time zone
 ```python
 # configuration.yaml
 homeassistant:
