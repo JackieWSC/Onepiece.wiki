@@ -92,20 +92,28 @@ sensor.miwifi_router_bytes_sent:
 * Group the devices by entities id
 * Create view for group 
 ```python
-# groups.yaml
-Device_Tracker:
-  name: Jackie Device
+# group
+Device_Tracker_1:
+  name: Jackie Devices
   entities:
     - device_tracker.jackies_iphone
-    - device_tracker.scity_ipad_mini
-    - device_tracker.scitys_imac
-    - device_tracker.34_7c_25_b4_00_1e
+    - device_tracker.34_7c_25_b4_00_1e # apple watch
+    - device_tracker.scity_ipad_mini 
 
+Device_Tracker_2:
+  name: Home Devices
+  entities:
+    - device_tracker.scitys_imac
+    - device_tracker.apple_tv
+    - device_tracker.hassio 
+
+# view
 Device_Tracker_View:
-  name: Device
+  name: All Devices
   view: yes
   entities:
-    - Device_Tracker
+    - group.device_tracker_1
+    - group.device_tracker_2
 ```
 
 ## Addon
