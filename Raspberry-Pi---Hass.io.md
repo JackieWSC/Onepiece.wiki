@@ -100,7 +100,7 @@ Device_Tracker:
     - device_tracker.scity_ipad_mini
     - device_tracker.scitys_imac
     - device_tracker.34_7c_25_b4_00_1e
-```
+
 Device_Tracker_View:
   name: Device
   view: yes
