@@ -79,9 +79,9 @@ apple_tv:
 }
 ```
 
-* Add Samba
+### Samba share
   * allow access the file on hass.io on other computer
-  * mac: ctrl+k, use smb:http://hassio.local with username and password to mount the driver
+  * on mac os: ctrl+k, use smb:http://hassio.local with username and password to mount the driver
 ```
 {
   "workgroup": "WORKGROUP",
@@ -95,8 +95,6 @@ apple_tv:
   ]
 }
 ```
-
-
 
 ## Reference
 * https://www.home-assistant.io/hassio/installation/
