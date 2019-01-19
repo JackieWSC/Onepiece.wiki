@@ -68,7 +68,8 @@ apple_tv:
 ```
   * click START and use the OPEN WEB UI to open the apps with username and password
 
-* Add Configurator
+* Add SSH server
+  * Allow ssh remote from other computer
   * Menu > Hass.io > ADD-ON STORE > SSH server > Install
   * Wait for the config come out, create the authorized_keys and save
 ```
@@ -79,6 +80,25 @@ apple_tv:
   "password": ""
 }
 ```
+
+* Add Samba
+  * allow access the file on hass.io on other computer
+  * mac: ctrl+k, use smb:http://hassio.local with username and password to mount the driver
+```
+{
+  "workgroup": "WORKGROUP",
+  "username": "hassio",
+  "password": "hassio",
+  "interface": "",
+  "allow_hosts": [
+    "10.0.0.0/8",
+    "172.16.0.0/12",
+    "192.168.0.0/16"
+  ]
+}
+```
+
+
 
 ## Reference
 * https://www.home-assistant.io/hassio/installation/
