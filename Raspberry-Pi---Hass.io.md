@@ -125,3 +125,4 @@ homeassistant:
 * youtube
   * [Home Assistant - Hass.io (Powered by HassOS) beginner's guide](https://www.youtube.com/watch?v=qnCRcGTznXs&t=163s)
   * [Setting Up the SSH Add On - HassIO](https://www.youtube.com/watch?v=L7PCPQYwspo)
+  * [sample](https://github.com/jackjohnsonuk/homeassistant-config)
