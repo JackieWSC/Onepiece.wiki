@@ -9,11 +9,13 @@
 * Wait for 10 mins
 * Access http://hassio.local:8123 for further setup
 
-## Homekit setup
+## Configuration (configuration.yaml)
+### Homekit setup
 * Create Name, Username and Password on the Home Assistant Page
 * Home assistant support homekit since 0.64
 * So it can be controlled from Apple’s Home app and Siri
 ```
+configuration.yaml
 homekit:
   filter:
     include_domains:
@@ -37,7 +39,7 @@ homekit:
       type: outlet
 ```
 
-## Apple TV setup
+### Apple TV setup
 * Get the login id
   * Service > apple_tv.apple_tv_scan
   * find the info on the first page
@@ -45,12 +47,33 @@ homekit:
   * Service > apple_tv.apple_tv_authenticate > input the entity "media_player.apple_tv"
   * call apple tv
 ```
+configuration.yaml
 apple_tv:
   - host: IP_1
     login_id: LOGIN_ID_1
     name: NAME_1
     start_off: START_OFF_1
     credentials: CREDENTIALS_1
+```
+
+### Home Assistant Info setup
+```
+configuration.yaml
+homeassistant:
+  # Name of the location where Home Assistant is running
+  name: Scity's Home
+  # Location required to calculate the time the sun rises and sets
+  latitude: 22.349022
+  longitude: 114.099514
+  # Impacts weather/sunrise data (altitude above sea level in meters)
+  elevation: 80
+  # metric for Metric, imperial for Imperial
+  unit_system: metric
+  # Pick yours from here: http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+  time_zone: Hongkong
+  temperature_unit: C
+  # Customization file
+  customize: !include customize.yaml
 ```
 
 ## Addon
