@@ -128,6 +128,30 @@ Device_Tracker_View:
   "password": null,
   ...
 }
+
+e.g.
+
+{
+  "username": "jackie",
+  "password": "jackie",
+  "ssl": false,
+  "certfile": "fullchain.pem",
+  "keyfile": "privkey.pem",
+  "allowed_networks": [
+    "192.168.0.0/16",
+    "172.30.0.0/16"
+  ],
+  "banned_ips": [
+    "8.8.8.8"
+  ],
+  "banlimit": 0,
+  "ignore_pattern": [
+    "__pycache__"
+  ],
+  "dirsfirst": false,
+  "enforce_basepath": false,
+  "notify_service": "persistent_notification.create"
+}
 ```
   * click START and use the OPEN WEB UI to open the apps with username and password
 
