@@ -58,14 +58,15 @@ apple_tv:
 
 ### Home Assistant Info setup (HassOS 2.12)
 * Setup the Location, time zone
+* Select the location via google map after HassOS 2.12
 ```python
 # configuration.yaml
 homeassistant:
   # Name of the location where Home Assistant is running
   name: Scity's Home
   # Location required to calculate the time the sun rises and sets
-  latitude: 22.349022
-  longitude: 114.099514
+  latitude: xx.xx
+  longitude: yy.yy
   # Impacts weather/sunrise data (altitude above sea level in meters)
   elevation: 80
   # metric for Metric, imperial for Imperial
