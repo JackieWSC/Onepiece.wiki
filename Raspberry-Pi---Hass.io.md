@@ -10,6 +10,33 @@
 * Access http://hassio.local:8123 for further setup
 
 ## Configuration (configuration.yaml)
+### Home Assistant Info setup (HassOS 2.12)
+* Setup the Location, time zone
+* Select the location via google map after HassOS 2.12
+```python
+# configuration.yaml
+homeassistant:
+  # Name of the location where Home Assistant is running
+  name: Scity's Home
+  # Location required to calculate the time the sun rises and sets
+  latitude: xx.xx
+  longitude: yy.yy
+  # Impacts weather/sunrise data (altitude above sea level in meters)
+  elevation: 80
+  # metric for Metric, imperial for Imperial
+  unit_system: metric
+  # Pick yours from here: http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+  time_zone: Hongkong
+  temperature_unit: C
+  # Customization file
+  customize: !include customize.yaml
+```
+### Wifi Setup
+* Format a USB as FAT32 with volume name 'CONFIG'
+* create a folder named 'network' in work
+* create a file named 'my-network'
+* plug the USB to raspberry Pi 3
+
 ### Homekit setup
 * Create Name, Username and Password on the Home Assistant Page
 * Home assistant support homekit since 0.64
@@ -56,27 +83,6 @@ apple_tv:
     credentials: 'credentials'
 ```
 
-### Home Assistant Info setup (HassOS 2.12)
-* Setup the Location, time zone
-* Select the location via google map after HassOS 2.12
-```python
-# configuration.yaml
-homeassistant:
-  # Name of the location where Home Assistant is running
-  name: Scity's Home
-  # Location required to calculate the time the sun rises and sets
-  latitude: xx.xx
-  longitude: yy.yy
-  # Impacts weather/sunrise data (altitude above sea level in meters)
-  elevation: 80
-  # metric for Metric, imperial for Imperial
-  unit_system: metric
-  # Pick yours from here: http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-  time_zone: Hongkong
-  temperature_unit: C
-  # Customization file
-  customize: !include customize.yaml
-```
 ### Customization
 * Allow you to name the device on font page
 * Allow you to show on/off the device on the font page
