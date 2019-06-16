@@ -36,6 +36,7 @@ homeassistant:
 * create a folder named 'network' in work
 * create a file named 'my-network'
 * plug the USB to raspberry Pi 3
+* [Reference](https://github.com/home-assistant/hassos/blob/dev/Documentation/network.md)
 ```
 [connection]
 id=my-network
