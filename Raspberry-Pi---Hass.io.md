@@ -56,7 +56,7 @@ apple_tv:
     credentials: 'credentials'
 ```
 
-### Home Assistant Info setup
+### Home Assistant Info setup (HassOS 2.12)
 * Setup the Location, time zone
 ```python
 # configuration.yaml
