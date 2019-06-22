@@ -225,6 +225,7 @@ e.g.
 ## Reference
 * [hassio installation](https://www.home-assistant.io/hassio/installation/)
 * [etcher](https://www.balena.io/etcher/?ref=etcher_menu)
+* [Icon](http://materialdesignicons.com/)
 * youtube
   * [Home Assistant - Hass.io (Powered by HassOS) beginner's guide](https://www.youtube.com/watch?v=qnCRcGTznXs&t=163s)
   * [Setting Up the SSH Add On - HassIO](https://www.youtube.com/watch?v=L7PCPQYwspo)
