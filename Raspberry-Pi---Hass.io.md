@@ -3,9 +3,10 @@
 ## Phrase 1
 * [done] Setup Hassio (HassOs 2.12) on Raspberry Pi
 * [done] Added Broadlink Device
-  * Control Samsung TV
-  * Control Dalen Light
+  * [done] Control Samsung TV
+  * [done] Control Dalen Light
 * Added Xiaomi MiJia BLE Sensor
+  * need to get the mac address with android phone
 * Setup Customization
 * Setup Lovelace UI
 
