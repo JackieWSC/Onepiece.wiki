@@ -133,6 +133,15 @@ sensor.miwifi_router_bytes_received:
   hidden: true
 sensor.miwifi_router_bytes_sent:
   hidden: true
+switch.dalen_led_on_off: {}
+switch.samsung_tv:
+  icon: mdi:television
+switch.samsung_tv_hdmi:
+  icon: mdi:video-input-hdmi
+switch.dalen_led_up_down:
+  icon: mdi:lightbulb-on-outline
+switch.dalen_led_warm_cool:
+  icon: mdi:white-balance-sunny
 ```
 ### Group and View
 * Group the devices by entities id
@@ -152,15 +161,81 @@ Device_Tracker_2:
     - device_tracker.scitys_imac
     - device_tracker.apple_tv
     - device_tracker.hassio 
-
-# view
-Device_Tracker_View:
-  name: All Devices
-  view: yes
-  entities:
-    - group.device_tracker_1
-    - group.device_tracker_2
 ```
+
+# Lovelace UI
+* customizable and powerful way for users to manage their homes, working both on mobile and desktop
+* UI Editor. A configuration UI to manage your Lovelace UI including live preview when editing cards.
+
+## Lovelace UI - Example
+* vertical card
+```
+- cards:
+      - type: vertical-stack
+        cards:
+          - type: markdown
+            content: |
+              ## Living Room
+          - type: horizontal-stack
+            cards:
+              - type: entity-button
+                entity: switch.samsung_tv
+                hold_action:
+                  action: more-info
+                icon: 'mdi:television'
+                icon_height: 64px
+                name: Samsung TV
+                show_icon: true
+                show_name: true
+                tap_action:
+                  action: toggle
+                theme: default
+              - type: entity-button
+                entity: switch.dalen_led_on_off
+                hold_action:
+                  action: more-info
+                icon: 'mdi:lightbulb-outline'
+                icon_height: 64px
+                name: Dalen
+                show_icon: true
+                show_name: true
+                tap_action:
+                  action: toggle
+          - type: vertical-stack
+            cards:
+              - type: entities
+                title: Dalen Light
+                entities:
+                  - entity: switch.dalen_led_warm_cool
+                    name: Cool / Warm
+                  - entity: switch.dalen_led_up_down
+                    name: Dark / Bright
+                show_header_toggle: false
+          - type: vertical-stack
+            cards:
+              - type: entities
+                title: TV
+                entities:
+                  - entity: switch.samsung_tv_hdmi
+                    name: HDMI
+                show_header_toggle: false
+```
+* entity-button
+```
+      - entity: switch.samsung_tv
+        hold_action:
+          action: more-info
+        icon: 'mdi:television'
+        icon_height: 64px
+        name: Samsung TV
+        show_icon: true
+        show_name: true
+        tap_action:
+          action: toggle
+        theme: default
+        type: entity-button
+```
+
 ### Broadlink
 * How to obtain IR/RF packets
   * Developer Tools > Service
