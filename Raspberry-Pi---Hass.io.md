@@ -241,6 +241,22 @@ Device_Tracker_2:
   * Developer Tools > Service
     * Service:broadlink.learn
     * {"host":"192.168.31.136"}
+```
+switch:
+  - platform: broadlink
+    host: 192.168.31.136
+    mac: '<mac address>'
+    timeout: 15
+    switches:
+      samsung_tv:
+        friendly_name: "Living Room TV"
+        command_on: '<get by broadlink.learn service>'
+        command_off: '<get by broadlink.learn service>'
+      samsung_tv_hdmi:
+        friendly_name: "Living Room TV HDMI"
+        command_on: '<get by broadlink.learn service>'
+        command_off: '<get by broadlink.learn service>'
+```
 
 ## Addon
 ### Configurator
