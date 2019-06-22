@@ -7,6 +7,7 @@
   * [done] Control Dalen Light
 * Added Xiaomi MiJia BLE Sensor
   * need to get the mac address with android phone
+  * [link](https://www.home-assistant.io/components/mitemp_bt/)
 * Setup Customization
 * Setup Lovelace UI
 
