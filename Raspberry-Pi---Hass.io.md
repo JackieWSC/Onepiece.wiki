@@ -141,12 +141,6 @@ Device_Tracker_2:
     - device_tracker.apple_tv
     - device_tracker.hassio 
 
-### Broadlink
-* How to obtain IR/RF packets
-  * Developer Tools > Service
-    * Service:broadlink.learn
-    * {"host":"192.168.31.136"}
-
 # view
 Device_Tracker_View:
   name: All Devices
@@ -155,6 +149,11 @@ Device_Tracker_View:
     - group.device_tracker_1
     - group.device_tracker_2
 ```
+### Broadlink
+* How to obtain IR/RF packets
+  * Developer Tools > Service
+    * Service:broadlink.learn
+    * {"host":"192.168.31.136"}
 
 ## Addon
 ### Configurator
