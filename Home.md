@@ -11,7 +11,7 @@
 * [Raspberry Pi](/JackieWSC/Onepiece/wiki/Raspberry-Pi)
 * [Raspberry Pi Auto Car](/JackieWSC/Onepiece/wiki/Raspberry-Pi-Auto-Car)
 * Project
-  * [Home Assistant](ackieWSC/Onepiece/wiki/Raspberry-Pi---Hass.io)
+  * [Home Assistant](JackieWSC/Onepiece/wiki/Raspberry-Pi---Hass.io)
   
 # TCL Script
 * [TCL](/JackieWSC/Onepiece/wiki/TCL)
