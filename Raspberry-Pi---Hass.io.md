@@ -8,9 +8,11 @@
 * Added Xiaomi MiJia BLE Sensor
   * need to get the mac address with android phone
   * [link](https://www.home-assistant.io/components/mitemp_bt/)
-* Setup Customization
-* Setup Lovelace UI
+* [done] Setup Customization
+* [done] Setup Lovelace UI
   * [Introduction](https://www.juanmtech.com/home-assistant-new-user-interface-and-ui-editor/)
+* [done] Setup Themes
+  * [Themes](https://www.juanmtech.com/themes-in-home-assistant/)
 
 ## Installation
 * Download the Hass.io image
