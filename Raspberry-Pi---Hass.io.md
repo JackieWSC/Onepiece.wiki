@@ -1,5 +1,14 @@
 # Raspberry Pi - Hass.io
 
+## Phrase 1
+* [done] Setup Hassio (HassOs 2.12) on Raspberry Pi
+* [done] Added Broadlink Device
+  * Control Samsung TV
+  * Control Dalen Light
+* Added Xiaomi MiJia BLE Sensor
+* Setup Customization
+* Setup Lovelace UI
+
 ## Installation
 * Download the Hass.io image
 * Download the etcher
