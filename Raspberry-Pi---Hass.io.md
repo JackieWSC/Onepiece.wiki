@@ -258,6 +258,17 @@ switch:
         command_off: '<get by broadlink.learn service>'
 ```
 
+
+### Weather
+* Create the account on Dark Sky
+```python
+weather:
+  - platform: darksky
+    api_key: '<api key>'
+    latitude: '22.287121'
+    longitude: '114.145313'
+    mode: 'hourly'
+```
 ## Addon
 ### Configurator
   * Menu > Hass.io > ADD-ON STORE > Configurator > Install
