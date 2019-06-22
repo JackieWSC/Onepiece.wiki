@@ -10,6 +10,7 @@
   * [link](https://www.home-assistant.io/components/mitemp_bt/)
 * Setup Customization
 * Setup Lovelace UI
+  * [Introduction](https://www.juanmtech.com/home-assistant-new-user-interface-and-ui-editor/)
 
 ## Installation
 * Download the Hass.io image
