@@ -49,7 +49,7 @@ homeassistant:
 * create a file named 'my-network'
 * plug the USB to raspberry Pi 3
 * [Reference](https://github.com/home-assistant/hassos/blob/dev/Documentation/network.md)
-```
+```python
 [connection]
 id=my-network
 uuid=72111c67-4a5d-4d5c-925e-f8ee26efb3c3
@@ -169,7 +169,7 @@ Device_Tracker_2:
 
 ## Lovelace UI - Example
 * vertical card
-```
+```python
 - cards:
       - type: vertical-stack
         cards:
@@ -221,7 +221,7 @@ Device_Tracker_2:
                 show_header_toggle: false
 ```
 * entity-button
-```
+```python
       - entity: switch.samsung_tv
         hold_action:
           action: more-info
@@ -241,7 +241,7 @@ Device_Tracker_2:
   * Developer Tools > Service
     * Service:broadlink.learn
     * {"host":"192.168.31.136"}
-```
+```python
 switch:
   - platform: broadlink
     host: 192.168.31.136
@@ -262,7 +262,7 @@ switch:
 ### Configurator
   * Menu > Hass.io > ADD-ON STORE > Configurator > Install
   * Wait for the config come out, create the username and password and save
-```
+```python
 {
   "username": "admin",
   "password": null,
@@ -299,7 +299,7 @@ e.g.
   * Allow ssh remote from other computer
   * Menu > Hass.io > ADD-ON STORE > SSH server > Install
   * Wait for the config come out, create the authorized_keys and save
-```
+```python
 {
   "authorized_keys": [
     "ssh-rsa AKDJD3839...== my-key"
@@ -311,7 +311,7 @@ e.g.
 ### Samba share
   * allow access the file on hass.io on other computer
   * on mac os: ctrl+k, use smb:http://hassio.local with username and password to mount the driver
-```
+```python
 {
   "workgroup": "WORKGROUP",
   "username": "hassio",
