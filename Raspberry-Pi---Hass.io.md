@@ -5,6 +5,7 @@
 * [done] Added Broadlink Device
   * [done] Control Samsung TV
   * [done] Control Dalen Light
+  * [link](https://github.com/login/oauth/authorize?client_id=7e0a3cd836d3e544dbd9&redirect_uri=https%3A%2F%2Fgist.github.com%2Fauth%2Fgithub%2Fcallback%3Freturn_to%3Dhttps%253A%252F%252Fgist.github.com%252FSnipercaine%252F7bf0f3d8bbd839eaef8f5320f2fedad4&response_type=code&state=2a89b599695fa62556809b64f3bca9a6acedaa80ee88a19a0623857a9845186e)
 * Added Xiaomi MiJia BLE Sensor
   * need to get the mac address with android phone
   * [link](https://www.home-assistant.io/components/mitemp_bt/)
