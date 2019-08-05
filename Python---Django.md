@@ -226,6 +226,16 @@ heroku pg:pull DATABASE_URL herokulocaldb --app monitorapi
 # push the database form local to herku
 heroku pg:push herokulocaldb DATABASE_URL --app monitorapi
 
+# example:
+ ▸    Remote database is not empty. Please create a new database or use heroku pg:reset
+Scitys-iMac:monitorapi_heroku Scity$ heroku pg:reset DATABASE
+ ›   Warning: heroku update available from 7.21.0 to 7.27.1
+ ▸    WARNING: Destructive action
+ ▸    postgresql-rugged-43376 will lose all of its data
+ ▸    
+ ▸    To proceed, type monitorapi or re-run this command with --confirm monitorapi
+
+> monitorapi
 ```
 
 ## How to update the model on heroku
