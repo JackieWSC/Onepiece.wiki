@@ -7,6 +7,7 @@
   * Package versions are managed by package management system conda
 
 * pyCharm
+  * IDE for python language 
 
 * Python
   * Check the python version after installed the Anaconda
