@@ -1,4 +1,5 @@
 # Python
+* [Setup](/JackieWSC/Onepiece/wiki/Python-Setup)
 * [Django](/JackieWSC/Onepiece/wiki/Python---Django)
   * Project
     * [Stock Monitor API](https://github.com/JackieWSC/Onepiece/tree/master/python/django/monitor/monitorapi)
