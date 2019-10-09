@@ -6,6 +6,8 @@
   * Simplify package management and deployment
   * Package versions are managed by package management system conda
 
+* pyCharm
+
 * Python
   * Check the python version after installed the Anaconda
 ```
@@ -36,6 +38,11 @@ conda 4.5.4
 # Reference
 * Anaconda
   * [Anaconda](https://www.anaconda.com/download/#macos)
+* PyCharm
+  * [PyCharm](https://www.jetbrains.com/pycharm/)
+  * Setup a project with Anaconda with PyChram
+  * [Anaconda and PyCharm Installation Guide](https://www.youtube.com/watch?v=s-wjHkoQGPs)
 * Conda
   * [Command](https://docs.conda.io/projects/conda/en/latest/commands.html)
+
 
