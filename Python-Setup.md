@@ -36,6 +36,33 @@ alabaster                 0.7.10           py36h174008c_0
 conda 4.5.4
 ````
 
+* Create the virtual environment
+```
+$ conda create -n envName
+e.g.
+$ conda create -n my_it30days jupyter
+```
+* Activate and Deactivate the environment
+```
+# To activate this environment, use
+#
+#     $ conda activate my_it30days
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+```
+
+* List all the virtual environment
+```
+conda env list
+
+# conda environments:
+#
+base                  *  /opt/anaconda3
+my_it30days              /opt/anaconda3/envs/my_it30days
+```
+
 # Reference
 * Anaconda
   * [Anaconda](https://www.anaconda.com/download/#macos)
